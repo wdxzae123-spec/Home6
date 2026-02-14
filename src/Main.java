@@ -37,16 +37,15 @@ void main() {
         System.out.println("Месяц " + i6 + " сумма накомплений равна " + total + " рублей");
     }
     System.out.println("Задача 9");
-    int solary1 = 29000;
-    int total1 = 0;
-    for (int i7 = 0; i7 <= 12; i7++) {
-        total1= total1+ total1/100;
-        total1 = total1 + solary1;
+
+    int total1 = 29000;
+    for (int i7 = 1; i7 <= 12; i7++) {
+        total1 = total1 + total1 / 100;
         System.out.println("Месяц " + i7 + " сумма накомплений равна " + total1 + " рублей");
     }
     System.out.println(total1);
     System.out.println("Задача 10");
-    for (int i7 = 1; i7 <= 10;  i7++) {
-        System.out.println("2*"+i7+"="+(i7*2));
+    for (int i7 = 1; i7 <= 10; i7++) {
+        System.out.println("2*" + i7 + "=" + (i7 * 2));
     }
 }
